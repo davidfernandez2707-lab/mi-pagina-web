@@ -28,7 +28,7 @@ elementos.forEach(el => {
     aparecerAlHacerScroll.observe(el);
 });
 
-fetch("/mi-pagina-web/noticias.json")
+fetch("/mi-pagina-web/data/noticias.json")
   .then(response => response.json())
   .then(noticias => {
     const contenedor = document.getElementById("lista-noticias");
